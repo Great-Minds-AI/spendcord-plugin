@@ -1,0 +1,15 @@
+{
+  "name": "spendcord",
+  "owner": {
+    "name": "SpendCord",
+    "email": "support@spendcord.com"
+  },
+  "description": "SpendCord's plugin for asking about your cloud and AI bills.",
+  "plugins": [
+    {
+      "name": "spendcord",
+      "source": "./",
+      "description": "Connects to SpendCord's MCP server and adds a skill that describes its tools."
+    }
+  ]
+}

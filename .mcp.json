@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spendcord": {
+      "type": "http",
+      "url": "https://mcp.spendcord.com/mcp"
+    }
+  }
+}
