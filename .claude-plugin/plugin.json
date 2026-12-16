@@ -1,5 +1,6 @@
 {
   "name": "spendcord",
+  "displayName": "SpendCord",
   "version": "1.0.0",
   "description": "Connects to SpendCord's MCP server, so you can ask about your cloud and AI bills: what you spent, what moved and why, alerts, projects and budgets.",
   "author": {
@@ -13,5 +14,6 @@
   "keywords": ["cloud-costs", "billing", "spend", "budgets", "finops"],
   "documentationUrl": "https://spendcord.com/quickstart",
   "privacyPolicyUrl": "https://spendcord.com/privacy",
-  "termsOfServiceUrl": "https://spendcord.com/terms"
+  "termsOfServiceUrl": "https://spendcord.com/terms",
+  "supportUrl": "mailto:support@spendcord.com"
 }
