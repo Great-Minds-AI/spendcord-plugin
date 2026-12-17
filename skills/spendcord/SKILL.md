@@ -71,7 +71,7 @@ server answers questions from that journal. This page says what each tool answer
 ## Connecting an account
 
 - `start_account_connection` returns a link to the connect page.
-  Credentials are entered only on that page: no tool takes a key, token or password, so one typed into the conversation is never used.
+  Vendor account access is set up only on that page. No tool takes a secret of any kind, so one typed into the conversation is never used.
 - After a connection, `get_workspace_status` shows the account, and its history loads: this month and up to 12 before
   it, where the vendor has the figures.
 - For AWS there is a second way. `get_aws_connection_setup` returns what an IAM role needs, and `connect_aws_account`
